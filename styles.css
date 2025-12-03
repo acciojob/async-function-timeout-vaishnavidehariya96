@@ -1,1 +1,55 @@
-/*  your css code here. If applicable */
+/* Basic body styling */
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 50px;
+  background-color: #f0f8ff;
+  color: #333;
+}
+
+/* Heading */
+h1 {
+  color: #2c3e50;
+  margin-bottom: 30px;
+}
+
+/* Input fields */
+input[type="text"], input[type="number"] {
+  padding: 10px;
+  margin: 10px 5px;
+  width: 200px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+/* Button styling */
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 5px;
+  border: none;
+  background-color: #3498db;
+  color: white;
+  cursor: pointer;
+  margin-left: 5px;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #2980b9;
+}
+
+/* Output div styling */
+#output {
+  margin-top: 30px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #27ae60;
+  padding: 15px 20px;
+  border: 2px solid #27ae60;
+  display: inline-block;
+  border-radius: 8px;
+  min-width: 150px;
+  background-color: #eafaf1;
+}
